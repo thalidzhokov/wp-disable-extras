@@ -30,6 +30,54 @@ On Windows PowerShell, use `Move-Item` and `$env:TEMP\disable-extras-dotgit` ins
 
 Later commits of files already in the site index keep `.git` in place.
 
+### What it turns off
+
+Checked options disable a feature. Defaults match what the theme used to turn off. Settings: **Settings → Disable Extras**.
+
+Groups: WordPress core, Yoast SEO, Redis Object Cache, EmbedPress, WPForms, WP Mail SMTP. A third-party group applies only when that plugin is active. Options that map to a `wp-config.php` constant stay locked when that constant is already defined.
+
+### Installation
+
+1. Copy the plugin to `wp-content/plugins/disable-extras`
+2. Activate **Disable Extras**
+3. Open **Settings → Disable Extras**
+
+Or clone:
+
+```bash
+git clone https://github.com/thalidzhokov/disable-extras.git wp-content/plugins/disable-extras
+```
+
+### Tests
+
+```bash
+docker compose exec -T php php /var/www/html/wp-content/plugins/disable-extras/tests/run.php
+```
+
+See [tests/README.md](tests/README.md).
+
+### Release zip
+
+Build a WordPress.org-ready archive (no `.git`, no `tests/`, no `bin/`):
+
+```bash
+php bin/build-zip.php
+```
+
+Output: `releases/disable-extras-{version}.zip` (folder root inside the zip is `disable-extras/`).
+
+Upload that zip on https://wordpress.org/plugins/developers/add/
+
+### Plugin Check
+
+```bash
+wp plugin check disable-extras --exclude-directories=bin,tests,releases --exclude-files=.gitignore,.distignore
+```
+
+### License
+
+GPLv2 or later. See `license.txt`.
+
 ---
 
 ## Русский
@@ -51,3 +99,51 @@ mv /tmp/disable-extras-dotgit wordpress/wp-content/plugins/disable-extras/.git
 В Windows PowerShell вместо `mv` и `/tmp/disable-extras-dotgit` — `Move-Item` и `$env:TEMP\disable-extras-dotgit`.
 
 Следующие коммиты файлов, которые уже есть в индексе сайта, делают с `.git` на месте.
+
+### Что отключает
+
+Галочка отключает функцию. Значения по умолчанию совпадают с тем, что раньше выключала тема. Настройки: **Настройки → Disable Extras**.
+
+Группы: ядро WordPress, Yoast SEO, Redis Object Cache, EmbedPress, WPForms, WP Mail SMTP. Чужая группа применяется, только если этот плагин активен. Опция, которая совпадает с константой в `wp-config.php`, остаётся заблокированной, если константа уже задана.
+
+### Установка
+
+1. Скопировать плагин в `wp-content/plugins/disable-extras`
+2. Активировать **Disable Extras**
+3. Открыть **Настройки → Disable Extras**
+
+Или клон:
+
+```bash
+git clone https://github.com/thalidzhokov/disable-extras.git wp-content/plugins/disable-extras
+```
+
+### Тесты
+
+```bash
+docker compose exec -T php php /var/www/html/wp-content/plugins/disable-extras/tests/run.php
+```
+
+См. [tests/README.md](tests/README.md).
+
+### Релизный zip
+
+Сборка архива для wordpress.org (без `.git`, без `tests/`, без `bin/`):
+
+```bash
+php bin/build-zip.php
+```
+
+Результат: `releases/disable-extras-{version}.zip` (внутри корень папки `disable-extras/`).
+
+Этот zip загружают на https://ru.wordpress.org/plugins/developers/add/
+
+### Plugin Check
+
+```bash
+wp plugin check disable-extras --exclude-directories=bin,tests,releases --exclude-files=.gitignore,.distignore
+```
+
+### Лицензия
+
+GPLv2 или позднее. См. `license.txt`.

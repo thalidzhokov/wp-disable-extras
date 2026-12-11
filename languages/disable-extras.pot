@@ -1,0 +1,1187 @@
+# Copyright (C) 2026 Albert Thalidzhokov
+# This file is distributed under the same license as the Disable Extras plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Disable Extras 1.4.0\n"
+"Report-Msgid-Bugs-To: https://github.com/thalidzhokov/disable-extras\n"
+"Language-Team: English\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: disable-extras\n"
+
+msgid "A checked option disables that feature. Defaults match what the theme used to turn off."
+msgstr ""
+
+msgid "Schema blocks in the editor"
+msgstr ""
+
+msgid "Assessment markers in content"
+msgstr ""
+
+msgid "Upsells / promotions"
+msgstr ""
+
+msgid "API & remote access"
+msgstr ""
+
+msgid "Adjacent rel links"
+msgstr ""
+
+msgid "Admin UI"
+msgstr ""
+
+msgid "Admin bar"
+msgstr ""
+
+msgid "Admin bar & dashboard"
+msgstr ""
+
+msgid "Admin bar on the front end (all users)"
+msgstr ""
+
+msgid "Admin bar on the front end (non-admins)"
+msgstr ""
+
+msgid "Admin bar: WordPress logo menu"
+msgstr ""
+
+msgid "Recommended — less clutter"
+msgstr ""
+
+msgid "Disables the Admin bar item <code>#wp-admin-bar-wp-logo</code> About WordPress (Documentation, Learn, Support, Feedback)"
+msgstr ""
+
+msgid "Login"
+msgstr ""
+
+msgid "Login: WordPress logo → blog name"
+msgstr ""
+
+msgid "Menu: Integrations"
+msgstr ""
+
+msgid "Menu: Workouts"
+msgstr ""
+
+msgid "Menu: Courses"
+msgstr ""
+
+msgid "Menu: Academy"
+msgstr ""
+
+msgid "Menu: Licenses"
+msgstr ""
+
+msgid "Menu: Redirects"
+msgstr ""
+
+msgid "Dashboard widget: Yoast SEO"
+msgstr ""
+
+msgid "Dashboard widget: Wincher"
+msgstr ""
+
+msgid "Application Passwords"
+msgstr ""
+
+msgid "Assets"
+msgstr ""
+
+msgid "Atom/RDF feed formats"
+msgstr ""
+
+msgid "Author feeds"
+msgstr ""
+
+msgid "Automatic updates: WordPress core"
+msgstr ""
+
+msgid "Automatic updates: everything"
+msgstr ""
+
+msgid "Useful with manual/controlled deploys; not if you rely on auto security patches"
+msgstr ""
+
+msgid "Disables all background automatic updates: WordPress core, plugins, themes, translations"
+msgstr ""
+
+msgid "Automatic updates: plugins"
+msgstr ""
+
+msgid "Automatic updates: themes"
+msgstr ""
+
+msgid "Automatic updates: translations"
+msgstr ""
+
+msgid "Built-in WP-Cron"
+msgstr ""
+
+msgid "Category feeds"
+msgstr ""
+
+msgid "Content storage"
+msgstr ""
+
+msgid "Core sitemaps"
+msgstr ""
+
+msgid "Core ver= query arg on CSS/JS (WordPress version only)"
+msgstr ""
+
+msgid "oEmbed discovery links and host JS"
+msgstr ""
+
+msgid "Heartbeat"
+msgstr ""
+
+msgid "Custom taxonomy feeds"
+msgstr ""
+
+msgid "DNS prefetch"
+msgstr ""
+
+msgid "Dashboard widget"
+msgstr ""
+
+msgid "Dashicons for logged-out users"
+msgstr ""
+
+msgid "Dashboard widget: “At a Glance”"
+msgstr ""
+
+msgid "Dashboard widget: “Activity”"
+msgstr ""
+
+msgid "Dashboard widget: “Quick Draft”"
+msgstr ""
+
+msgid "Dashboard widget: “WordPress Events and News”"
+msgstr ""
+
+msgid "Dashboard widget: “Site Health Status”"
+msgstr ""
+
+msgid "Dashboard: Welcome panel"
+msgstr ""
+
+msgid "Network Dashboard widget: “Right Now”"
+msgstr ""
+
+msgid "Welcome panel"
+msgstr ""
+
+msgid "wp-admin > Dashboard"
+msgstr ""
+
+msgid "Network Admin > Dashboard"
+msgstr ""
+
+msgid "Disable"
+msgstr ""
+
+msgid "Disable Extras"
+msgstr ""
+
+msgid "Drop-in banners"
+msgstr ""
+
+msgid "Editor"
+msgstr ""
+
+msgid "Editor autosave"
+msgstr ""
+
+msgid "EmbedPress"
+msgstr ""
+
+msgid "EmbedPress and Plyr CSS/JS outside single"
+msgstr ""
+
+msgid "Embeds are disabled."
+msgstr ""
+
+msgid "Emoji (scripts, styles, mail, RSS)"
+msgstr ""
+
+msgid "Feeds"
+msgstr ""
+
+msgid "Feeds are disabled."
+msgstr ""
+
+msgid "Front-end scripts"
+msgstr ""
+
+msgid "Generator meta tag and RSS version"
+msgstr ""
+
+msgid "Recommended"
+msgstr ""
+
+msgid "Optional"
+msgstr ""
+
+msgid "Optional — useful with controlled deploys"
+msgstr ""
+
+msgid "Optional — useful with controlled deploys; not if you rely on auto security patches"
+msgstr ""
+
+msgid "Optional — useful on production with controlled deploys"
+msgstr ""
+
+msgid "Optional — useful if you set up a system cron"
+msgstr ""
+
+msgid "Removes the <code>&lt;meta name=\"generator\" content=\"WordPress 6.7.1\"&gt;</code> tag from HTML and the <code>&lt;generator&gt;https://wordpress.org/?v=6.7.1&lt;/generator&gt;</code> tag from RSS/Atom feeds"
+msgstr ""
+
+msgid "Global comments feed"
+msgstr ""
+
+msgid "Global posts feed"
+msgstr ""
+
+msgid "HTML comment in footer"
+msgstr ""
+
+msgid "Head & discovery"
+msgstr ""
+
+msgid "Heartbeat in admin"
+msgstr ""
+
+msgid "Heartbeat interval: slow (60s)"
+msgstr ""
+
+msgid "Heartbeat on the front end"
+msgstr ""
+
+msgid "Incoming pingbacks"
+msgstr ""
+
+msgid "Install/update/edit plugins and themes"
+msgstr ""
+
+msgid "Useful on production with controlled deploys"
+msgstr ""
+
+msgid "Disables installing and updating plugins and themes in wp-admin: <code>Plugins > Add New / Update</code> and <code>Appearance > Themes > Add New / Update</code>"
+msgstr ""
+
+msgid "Updates are still possible via WP-CLI or by replacing files on the server, not from wp-admin"
+msgstr ""
+
+msgid "Metrics collection"
+msgstr ""
+
+msgid "Outgoing pingbacks"
+msgstr ""
+
+msgid "Per-post comments feed"
+msgstr ""
+
+msgid "Plugin is not installed or active"
+msgstr ""
+
+msgid "Post revisions"
+msgstr ""
+
+msgid "Post type archive feeds"
+msgstr ""
+
+msgid "Premium redirects & notices"
+msgstr ""
+
+msgid "Premium: auto-redirects on slug change"
+msgstr ""
+
+msgid "Premium: trash/slug/term notifications"
+msgstr ""
+
+msgid "Pro / upsell banners"
+msgstr ""
+
+msgid "REST API discovery links (head, headers, RSD)"
+msgstr ""
+
+msgid "REST API for guests"
+msgstr ""
+
+msgid "REST API is disabled for guests."
+msgstr ""
+
+msgid "REST users endpoint for guests"
+msgstr ""
+
+msgid "REST users endpoint is disabled."
+msgstr ""
+
+msgid "RSD link"
+msgstr ""
+
+msgid "RSS footer («appeared first on…»)"
+msgstr ""
+
+msgid "Redirect disabled feeds to the homepage"
+msgstr ""
+
+msgid "Redis Object Cache"
+msgstr ""
+
+msgid "Resource hints (preconnect, prefetch, prerender)"
+msgstr ""
+
+msgid "SEO output"
+msgstr ""
+
+msgid "Save Changes"
+msgstr ""
+
+msgid "Search results feeds"
+msgstr ""
+
+msgid "Security & administration"
+msgstr ""
+
+msgid "Self-pingbacks"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Shortlink"
+msgstr ""
+
+msgid "Adjacent posts rel links (core)"
+msgstr ""
+
+msgid "Optional — only if a theme/plugin re-adds them"
+msgstr ""
+
+msgid "Removes <code>adjacent_posts_rel_link_wp_head</code> (<code>&lt;link rel=\"prev|next\"&gt;</code>). Core stopped outputting these in WP 5.6+; use when a theme or plugin hooks them back. For Yoast’s own prev/next use the Yoast tab"
+msgstr ""
+
+msgid "Removes core <code>&lt;link rel=\"prev\"&gt;</code> and <code>&lt;link rel=\"next\"&gt;</code> from the front <code>&lt;head&gt;</code> on singular posts (separate from the Yoast option)"
+msgstr ""
+
+msgid "Site URL in WordPress.org update requests"
+msgstr ""
+
+msgid "Tag feeds"
+msgstr ""
+
+msgid "Texturization (smart quotes, dashes, ellipsis)"
+msgstr ""
+
+msgid "Theme and plugin file editor"
+msgstr ""
+
+msgid "Disables the theme and plugin file editors in wp-admin: <code>Appearance > Theme File Editor</code> and <code>Plugins > Plugin File Editor</code>"
+msgstr ""
+
+msgid "Thickbox on the front end"
+msgstr ""
+
+msgid "Tracking"
+msgstr ""
+
+msgid "Trash"
+msgstr ""
+
+msgid "Permanent deletion without trash is not recommended"
+msgstr ""
+
+msgid "Disables the trash for posts/media/comments: items are permanently deleted immediately in wp-admin content lists"
+msgstr ""
+
+msgid "UI & metrics"
+msgstr ""
+
+msgid "Unfiltered HTML for admins/editors"
+msgstr ""
+
+msgid "Update nags only for users who can update"
+msgstr ""
+
+msgid "Updates"
+msgstr ""
+
+msgid "WLW Manifest link"
+msgstr ""
+
+msgid "WP"
+msgstr ""
+
+msgid "What is removed"
+msgstr ""
+
+msgid "Where it is removed"
+msgstr ""
+
+msgid "Useful if you set up a system cron"
+msgstr ""
+
+msgid "Disables built-in WP-Cron on page load"
+msgstr ""
+
+msgid "Tasks from <code>wp_schedule_event()</code> and <code>wp_schedule_single_event()</code> stay queued and wait; there is no auto-run on page load"
+msgstr ""
+
+msgid "To run manually, call <code>wp-cron.php</code>, e.g. <code>php /path/to/wordpress/wp-cron.php</code>"
+msgstr ""
+
+msgid "Already set by a constant in wp-config.php"
+msgstr ""
+
+msgid "Can be disabled with a constant in wp-config.php"
+msgstr ""
+
+msgid "Not recommended"
+msgstr ""
+
+msgid "Disables creating new revisions (<code>WP_POST_REVISIONS</code>); the revisions UI in the editor stops growing. Existing <code>post_type = revision</code> rows in <code>wp_posts</code> are not deleted"
+msgstr ""
+
+msgid "Disables the revisions UI in the block/classic editor sidebar and deletes posts with <code>post_type = revision</code> from the <code>wp_posts</code> table"
+msgstr ""
+
+msgid "Recommended for better security"
+msgstr ""
+
+msgid "Disables the ability for Administrators and Editors to insert raw code such as <code>script</code>, <code>iframe</code> without kses in the post/page editor"
+msgstr ""
+
+msgid "OR"
+msgstr ""
+
+msgid "WordPress embeds (oEmbed host JS, embed endpoints)"
+msgstr ""
+
+msgid "XML-RPC"
+msgstr ""
+
+msgid "Yoast"
+msgstr ""
+
+msgid "embedpress-gallery-justify script"
+msgstr ""
+
+msgid "jQuery on the front end"
+msgstr ""
+
+msgid "oEmbed REST endpoint"
+msgstr ""
+
+msgid "oEmbed discovery links"
+msgstr ""
+
+msgid "emoji images instead of native characters in feeds/mail"
+msgstr ""
+
+msgid "Front end <head>"
+msgstr ""
+
+msgid "RSS/Atom feeds"
+msgstr ""
+
+msgid "Outgoing mail (wp_mail)"
+msgstr ""
+
+msgid "Front end and wp-admin (core CSS/JS URLs)"
+msgstr ""
+
+msgid "Front end for logged-out visitors"
+msgstr ""
+
+msgid "Front end"
+msgstr ""
+
+msgid "HTTP response headers"
+msgstr ""
+
+msgid "Front end <head> (RSD)"
+msgstr ""
+
+msgid "pingback.ping → own site URL when a post links to another own post"
+msgstr ""
+
+msgid "On publish / update (outbound pingbacks)"
+msgstr ""
+
+msgid "pingback.ping / trackback → other sites"
+msgstr ""
+
+msgid "On publish / update"
+msgstr ""
+
+msgid "HTTP headers"
+msgstr ""
+
+msgid "Discussion settings on posts"
+msgstr ""
+
+msgid "Front end <head> (singular content)"
+msgstr ""
+
+msgid "REST API"
+msgstr ""
+
+msgid "/embed/ rewrite + is_embed() templates"
+msgstr ""
+
+msgid "oEmbed discovery links and REST oEmbed routes"
+msgstr ""
+
+msgid "Embed templates"
+msgstr ""
+
+msgid "REST API for logged-out visitors"
+msgstr ""
+
+msgid "GET /wp-json/… → 401 for logged-out visitors"
+msgstr ""
+
+msgid "REST API entry in RSD"
+msgstr ""
+
+msgid "wp-admin"
+msgstr ""
+
+msgid "heartbeat_settings.interval = 60 (instead of ~15s)"
+msgstr ""
+
+msgid "Front end and wp-admin (where Heartbeat runs)"
+msgstr ""
+
+msgid "Conversion of \"quotes\" into “quotes”"
+msgstr ""
+
+msgid "Content, titles, excerpts, comments, feeds"
+msgstr ""
+
+msgid "Block / classic editor (post screens in wp-admin)"
+msgstr ""
+
+msgid "Front end for every logged-in user"
+msgstr ""
+
+msgid "Front end for users without manage_options"
+msgstr ""
+
+msgid ""
+"#wp-admin-bar-wp-logo\n"
+"About WordPress (Documentation, Learn, Support, Feedback)"
+msgstr ""
+
+msgid "Admin bar (front end and wp-admin)"
+msgstr ""
+
+msgid "wp-login.php (replaced with blog name text, no link)"
+msgstr ""
+
+msgid "Disabled feed URLs (when other feed options are on)"
+msgstr ""
+
+msgid "Global post feeds"
+msgstr ""
+
+msgid "Single post comment feeds"
+msgstr ""
+
+msgid "Author archives"
+msgstr ""
+
+msgid "Custom post type archives"
+msgstr ""
+
+msgid "Category taxonomy archives"
+msgstr ""
+
+msgid "Post tag taxonomy archives"
+msgstr ""
+
+msgid "Custom taxonomy archives"
+msgstr ""
+
+msgid "Search results"
+msgstr ""
+
+msgid "Feed format endpoints (RSS2 stays unless other feed options apply)"
+msgstr ""
+
+msgid "Automatic WordPress core updates (minor/major)"
+msgstr ""
+
+msgid "Background updater / Dashboard > Updates"
+msgstr ""
+
+msgid "Automatic plugin updates"
+msgstr ""
+
+msgid "Plugins list / background updater"
+msgstr ""
+
+msgid "Automatic theme updates"
+msgstr ""
+
+msgid "Appearance > Themes / background updater"
+msgstr ""
+
+msgid "Automatic language pack / translation updates"
+msgstr ""
+
+msgid "Background updater"
+msgstr ""
+
+msgid ""
+"All automatic updates:\n"
+"- WordPress core\n"
+"- plugins\n"
+"- themes\n"
+"- translations"
+msgstr ""
+
+msgid "Admin notice: “WordPress X.Y is available! Please update…”"
+msgstr ""
+
+msgid "wp-admin (users without update_core)"
+msgstr ""
+
+msgid "Outbound checks to api.wordpress.org"
+msgstr ""
+
+msgid "Users > Profile > Application Passwords"
+msgstr ""
+
+msgid "Authorization: Basic … (REST / XML-RPC app auth)"
+msgstr ""
+
+msgid "wp-admin > Users > Profile"
+msgstr ""
+
+msgid "REST API / XML-RPC"
+msgstr ""
+
+msgid "Front end sitemap endpoints"
+msgstr ""
+
+msgid "Appearance > Theme File Editor"
+msgstr ""
+
+msgid "Plugins > Plugin File Editor"
+msgstr ""
+
+msgid "Plugins > Add New / Update"
+msgstr ""
+
+msgid "Appearance > Themes > Add New / Update"
+msgstr ""
+
+msgid "Built-in WP-Cron spawned on front/admin page load (wp-cron.php)"
+msgstr ""
+
+msgid "Front end and wp-admin requests"
+msgstr ""
+
+msgid "Capability unfiltered_html (raw script/iframe without kses)"
+msgstr ""
+
+msgid "Post / page editor for Administrators and Editors"
+msgstr ""
+
+msgid "Revisions UI in the editor sidebar"
+msgstr ""
+
+msgid "wp_posts rows with post_type = revision"
+msgstr ""
+
+msgid "Block / classic editor; database"
+msgstr ""
+
+msgid "Trash for posts / media / comments (immediate permanent delete)"
+msgstr ""
+
+msgid "wp-admin content lists"
+msgstr ""
+
+msgid "Automatic redirect /old-slug/ → /new-slug/"
+msgstr ""
+
+msgid "When a post or term slug changes (Yoast Premium)"
+msgstr ""
+
+msgid "Notice when a post is trashed"
+msgstr ""
+
+msgid "Notice when a post/term slug changes"
+msgstr ""
+
+msgid "Notice when a term is deleted"
+msgstr ""
+
+msgid "Anonymous usage / telemetry data"
+msgstr ""
+
+msgid "Outbound to Yoast"
+msgstr ""
+
+msgid "FAQ, How-to, and other Yoast schema blocks"
+msgstr ""
+
+msgid "Block editor"
+msgstr ""
+
+msgid "SEO / readability highlight markers in content"
+msgstr ""
+
+msgid "Block / classic editor (post content)"
+msgstr ""
+
+msgid "RSS/Atom feed items (rssbefore / rssafter)"
+msgstr ""
+
+msgid "Front end <head> on singular posts"
+msgstr ""
+
+msgid "Admin notices (wpseo_admin_notices)"
+msgstr ""
+
+msgid "Promotional footer (wpseo_admin_footer)"
+msgstr ""
+
+msgid "AI Content Planner banner"
+msgstr ""
+
+msgid "wp-admin notices / Yoast screens"
+msgstr ""
+
+msgid "Post editor (block / classic / Elementor)"
+msgstr ""
+
+msgid "Yoast admin menu"
+msgstr ""
+
+msgid "wp-admin menu"
+msgstr ""
+
+msgid "Dashboard widget: “Yoast SEO”"
+msgstr ""
+
+msgid "Dashboard widget: “Wincher”"
+msgstr ""
+
+msgid "Admin bar: Redis / cache flush & metrics"
+msgstr ""
+
+msgid "Object Cache Pro / Redis Cache upsell banners"
+msgstr ""
+
+msgid "wp-admin > Settings (Redis screens)"
+msgstr ""
+
+msgid "Admin notices about object-cache.php drop-in updates"
+msgstr ""
+
+msgid "Front end HTML source"
+msgstr ""
+
+msgid "Hit/miss metrics charts and recorded timings"
+msgstr ""
+
+msgid "Redis Object Cache admin screens"
+msgstr ""
+
+msgid "Dashboard widget: “Redis Object Cache”"
+msgstr ""
+
+msgid "Archives, home, pages (not single posts)"
+msgstr ""
+
+msgid "Front end where EmbedPress gallery is used"
+msgstr ""
+
+msgid "pingback.ping via XML-RPC"
+msgstr ""
+
+msgid "Removes <code>&lt;script src=\"…/wp-emoji-release.min.js\"&gt;&lt;/script&gt;</code> and <code>&lt;link rel=\"stylesheet\" href=\"…/emoji.css\"&gt;</code> from the front <code>&lt;head&gt;</code>, and emoji images instead of native characters in RSS/Atom feeds and outgoing mail (<code>wp_mail</code>)"
+msgstr ""
+
+msgid "Removes the <code>?ver=</code> query arg only when it equals the WordPress version (e.g. <code>/wp-includes/css/dashicons.min.css?ver=6.7.1</code>). Assets with their own versions (jQuery, etc.) are left unchanged"
+msgstr ""
+
+msgid "Removes the <code>?ver=</code> query arg from core CSS/JS URLs on the front end and in wp-admin, e.g. <code>/wp-includes/js/jquery/jquery.min.js?ver=3.7.1</code>"
+msgstr ""
+
+msgid "Removes <code>&lt;link rel=\"dns-prefetch\" href=\"//s.w.org\"&gt;</code> and similar dns-prefetch links from the front <code>&lt;head&gt;</code>"
+msgstr ""
+
+msgid "Removes <code>&lt;link rel=\"preconnect|prefetch|prerender\" …&gt;</code> from the front <code>&lt;head&gt;</code>"
+msgstr ""
+
+msgid "Removes <code>&lt;link rel=\"stylesheet\" href=\"/wp-includes/css/dashicons.min.css\"&gt;</code> on the front end for logged-out visitors"
+msgstr ""
+
+msgid "Removes <code>&lt;script src=\"/wp-includes/js/jquery/jquery.min.js\"&gt;&lt;/script&gt;</code> and jQuery Migrate from the front end"
+msgstr ""
+
+msgid "Removes Thickbox <code>&lt;script&gt;</code> / <code>&lt;link&gt;</code> from the front end"
+msgstr ""
+
+msgid "Removes <code>&lt;link rel=\"EditURI\" type=\"application/rsd+xml\" title=\"RSD\" href=\"…/xmlrpc.php?rsd\"&gt;</code> from the front <code>&lt;head&gt;</code>"
+msgstr ""
+
+msgid "Removes <code>&lt;link rel=\"wlwmanifest\" type=\"application/wlwmanifest+xml\" href=\"…/wlwmanifest.xml\"&gt;</code> from the front <code>&lt;head&gt;</code>"
+msgstr ""
+
+msgid "Removes <code>&lt;link rel=\"shortlink\" href=\"https://example.com/?p=123\"&gt;</code> from the front <code>&lt;head&gt;</code> and the <code>Link: &lt;…&gt;; rel=shortlink</code> HTTP header"
+msgstr ""
+
+msgid "Disables <code>POST /xmlrpc.php</code> and removes the RSD <code>&lt;link rel=\"EditURI\" …&gt;</code> from the front <code>&lt;head&gt;</code>"
+msgstr ""
+
+msgid "Disables <code>pingback.ping</code> to the own site when a post links to another own post on publish/update"
+msgstr ""
+
+msgid "Disables outgoing <code>pingback.ping</code> / trackback to other sites on publish/update"
+msgstr ""
+
+msgid "Disables incoming <code>pingback.ping</code> via XML-RPC, removes the <code>X-Pingback</code> header, and closes pings via the <code>pings_open</code> filter"
+msgstr ""
+
+msgid "Disables incoming <code>pingback.ping</code> via XML-RPC, removes the <code>X-Pingback</code> header, and clears discussion pingback settings on posts"
+msgstr ""
+
+msgid "Removes oEmbed <code>&lt;link rel=\"alternate\" type=\"application/json+oembed\" …&gt;</code> / xml+oembed and <code>&lt;script src=\"…/wp-embed.min.js\"&gt;&lt;/script&gt;</code> (host JS) from the front <code>&lt;head&gt;</code> on singular content"
+msgstr ""
+
+msgid "Removes oEmbed <code>&lt;link rel=\"alternate\" type=\"application/json+oembed\" …&gt;</code> / xml+oembed and <code>&lt;script src=\"…/wp-embed.min.js\"&gt;&lt;/script&gt;</code> from the front <code>&lt;head&gt;</code> on singular content"
+msgstr ""
+
+msgid "Disables REST oEmbed routes <code>GET /wp-json/oembed/1.0/embed</code> and <code>GET /wp-json/oembed/1.0/proxy</code>"
+msgstr ""
+
+msgid "Disables WordPress embeds: <code>/embed/</code> templates, <code>wp-embed.min.js</code>, oEmbed discovery links and REST oEmbed routes"
+msgstr ""
+
+msgid "Blocks <code>GET /wp-json/wp/v2/users</code> for logged-out visitors"
+msgstr ""
+
+msgid "Returns 401 for logged-out visitors on the REST API (<code>GET /wp-json/…</code>)"
+msgstr ""
+
+msgid "Removes <code>&lt;link rel=\"https://api.w.org/\" href=\"…/wp-json/\"&gt;</code> from the front <code>&lt;head&gt;</code>, the matching HTTP <code>Link</code> header, and the REST entry in RSD"
+msgstr ""
+
+msgid "Removes <code>&lt;script src=\"…/heartbeat.min.js\"&gt;&lt;/script&gt;</code> and <code>admin-ajax.php?action=heartbeat</code> on the front end"
+msgstr ""
+
+msgid "Sets <code>heartbeat_settings.interval = 60</code> instead of ~15s on the front end and in wp-admin"
+msgstr ""
+
+msgid "Disables conversion of \"quotes\" into “quotes”, <code>--</code> > <code>—</code>, and <code>...</code> > <code>…</code> in content, titles, excerpts, comments, and feeds"
+msgstr ""
+
+msgid "Removes <code>&lt;script src=\"…/autosave.min.js\"&gt;&lt;/script&gt;</code> from the block/classic editor in wp-admin"
+msgstr ""
+
+msgid "Removes the Dashboard widget “At a Glance” from <code>wp-admin > Dashboard</code>"
+msgstr ""
+
+msgid "Removes the Network Dashboard widget “Right Now” from <code>Network Admin > Dashboard</code>"
+msgstr ""
+
+msgid "Removes the Dashboard widget “Activity” from <code>wp-admin > Dashboard</code>"
+msgstr ""
+
+msgid "Removes the Dashboard widget “Quick Draft” from <code>wp-admin > Dashboard</code>"
+msgstr ""
+
+msgid "Removes the Dashboard widget “WordPress Events and News” from <code>wp-admin > Dashboard</code>"
+msgstr ""
+
+msgid "Removes the Dashboard widget “Site Health Status” from <code>wp-admin > Dashboard</code>"
+msgstr ""
+
+msgid "Removes the Welcome panel from <code>wp-admin > Dashboard</code>"
+msgstr ""
+
+msgid "Hides <code>#wpadminbar</code> on the front end for every logged-in user"
+msgstr ""
+
+msgid "Replaces <code>&lt;h1 class=\"wp-login-logo\"&gt;&lt;a href=\"https://wordpress.org/\"&gt;…&lt;/a&gt;&lt;/h1&gt;</code> on <code>wp-login.php</code> with the blog name text (no link)"
+msgstr ""
+
+msgid "Redirects disabled feed URLs with <code>301</code> to the homepage (when other feed options are on)"
+msgstr ""
+
+msgid "Disables global post feeds (<code>/feed/</code>, <code>/rss/</code>, <code>/rss2/</code>, <code>/atom/</code>, <code>/rdf/</code>) and removes <code>&lt;link rel=\"alternate\" type=\"application/rss+xml\" …&gt;</code> from the front <code>&lt;head&gt;</code>"
+msgstr ""
+
+msgid "Disables <code>/comments/feed/</code> and removes comments feed alternate links from the front <code>&lt;head&gt;</code>"
+msgstr ""
+
+msgid "Disables per-post comment feeds (<code>/post-slug/feed/</code>, <code>/post-slug/comments/feed/</code>) and their alternate links in <code>&lt;head&gt;</code>"
+msgstr ""
+
+msgid "Disables per-post comment feeds (<code>/post-slug/feed/</code>, <code>/post-slug/comments/feed/</code>)"
+msgstr ""
+
+msgid "Disables author feeds (<code>/author/name/feed/</code>)"
+msgstr ""
+
+msgid "Disables custom post type archive feeds (<code>/cpt-slug/feed/</code>)"
+msgstr ""
+
+msgid "Disables category feeds (<code>/category/news/feed/</code>)"
+msgstr ""
+
+msgid "Disables tag feeds (<code>/tag/esports/feed/</code>)"
+msgstr ""
+
+msgid "Disables custom taxonomy feeds (<code>/taxonomy-slug/term/feed/</code>)"
+msgstr ""
+
+msgid "Disables search result feeds (<code>/?s=query&amp;feed=rss2</code>)"
+msgstr ""
+
+msgid "Disables Atom/RDF/RSS format endpoints (<code>/feed/atom/</code>, <code>/feed/rdf/</code>, <code>/feed/rss/</code>); RSS2 stays unless other feed options apply"
+msgstr ""
+
+msgid "Disables automatic WordPress core updates (minor/major) in the background updater / <code>Dashboard > Updates</code>"
+msgstr ""
+
+msgid "Disables automatic plugin updates in the plugins list / background updater"
+msgstr ""
+
+msgid "Disables automatic theme updates in <code>Appearance > Themes</code> / background updater"
+msgstr ""
+
+msgid "Disables automatic language pack / translation updates in the background updater"
+msgstr ""
+
+msgid "Hides update nags (“WordPress X.Y is available! Please update…”) in wp-admin for users without <code>update_core</code>"
+msgstr ""
+
+msgid "Stops sending the site URL in <code>User-Agent</code> / <code>wp_blog</code> / <code>wp_install</code> headers on outbound checks to <code>api.wordpress.org</code>"
+msgstr ""
+
+msgid "Disables Application Passwords in <code>Users > Profile</code> and Basic auth for REST / XML-RPC apps"
+msgstr ""
+
+msgid "Disables core sitemap endpoints (<code>/wp-sitemap.xml</code>, <code>/wp-sitemap-posts-post-1.xml</code>, <code>/wp-sitemap-users-1.xml</code>)"
+msgstr ""
+
+msgid "Disables Yoast Premium automatic redirects <code>/old-slug/</code> > <code>/new-slug/</code> when a post or term slug changes"
+msgstr ""
+
+msgid "Disables Yoast Premium admin notices when a post is trashed, a post/term slug changes, or a term is deleted"
+msgstr ""
+
+msgid "Disables anonymous Yoast usage / telemetry data sent outbound to Yoast"
+msgstr ""
+
+msgid "Disables Yoast FAQ, How-to, and other schema blocks in the block editor"
+msgstr ""
+
+msgid "Disables SEO / readability highlight markers in post content in the block/classic editor"
+msgstr ""
+
+msgid "Removes the RSS footer line like “The post Title appeared first on Blog” (or the Russian variant) from RSS/Atom feed items"
+msgstr ""
+
+msgid "Removes <code>&lt;link rel=\"prev\"&gt;</code> and <code>&lt;link rel=\"next\"&gt;</code> from the front <code>&lt;head&gt;</code> on singular posts"
+msgstr ""
+
+msgid "Removes Yoast upsells: admin notices, promotional footer, AI Content Planner banner, premium analysis ads in the editor, and menu items <code>Yoast > Upgrade</code> / <code>Yoast > AI Brand Insights</code>"
+msgstr ""
+
+msgid "Removes the <code>Yoast > Integrations</code> item from the wp-admin menu"
+msgstr ""
+
+msgid "Removes the <code>Yoast > Workouts</code> item from the wp-admin menu"
+msgstr ""
+
+msgid "Removes the <code>Yoast > Courses</code> item from the wp-admin menu"
+msgstr ""
+
+msgid "Removes the <code>Yoast > Academy</code> item from the wp-admin menu"
+msgstr ""
+
+msgid "Removes Yoast Premium licenses screens from the wp-admin menu"
+msgstr ""
+
+msgid "Removes <code>Yoast > Redirects</code> (<code>admin.php?page=wpseo_redirects</code>) from the wp-admin menu"
+msgstr ""
+
+msgid "Removes the Dashboard widget “Yoast SEO” from <code>wp-admin > Dashboard</code>"
+msgstr ""
+
+msgid "Removes the Dashboard widget “Wincher” from <code>wp-admin > Dashboard</code>"
+msgstr ""
+
+msgid "Removes Redis / cache flush & metrics from the Admin bar (front end and wp-admin)"
+msgstr ""
+
+msgid "Removes Object Cache Pro / Redis Cache upsell banners from <code>wp-admin > Settings</code> (Redis screens)"
+msgstr ""
+
+msgid "Removes admin notices about <code>object-cache.php</code> drop-in updates in wp-admin"
+msgstr ""
+
+msgid "Removes the HTML comment <code>&lt;!-- Performance optimized by Redis Object Cache. Learn more: … --&gt;</code> from the front-end HTML source"
+msgstr ""
+
+msgid "Disables hit/miss metrics charts and recorded timings on Redis Object Cache admin screens"
+msgstr ""
+
+msgid "Removes the Dashboard widget “Redis Object Cache” from <code>wp-admin > Dashboard</code>"
+msgstr ""
+
+msgid "Removes EmbedPress / Plyr CSS/JS (<code>embedpress.css</code>, <code>plyr.css</code>, <code>plyr.polyfilled.js</code>, <code>pdfobject.js</code>) on archives, home, and pages (not single posts)"
+msgstr ""
+
+msgid "Removes <code>&lt;script src=\"…/embedpress-gallery-justify.js\"&gt;&lt;/script&gt;</code> on the front end where an EmbedPress gallery is used"
+msgstr ""
+
+msgid "jQuery Migrate on the front end"
+msgstr ""
+
+msgid "Block library / global / classic-theme CSS on the front end"
+msgstr ""
+
+msgid "capital_P_dangit (force “WordPress” spelling)"
+msgstr ""
+
+msgid "Remote block patterns (api.wordpress.org)"
+msgstr ""
+
+msgid "Admin footer: “Thank you for creating with WordPress”"
+msgstr ""
+
+msgid "Login: language switcher"
+msgstr ""
+
+msgid "Comments (front end, admin, new comments)"
+msgstr ""
+
+msgid "Author archives and ?author= enumeration"
+msgstr ""
+
+msgid "Comments"
+msgstr ""
+
+msgid "Removes only <code>jquery-migrate.min.js</code> from the front end; keeps jQuery itself. Redundant if “jQuery on the front end” is already on"
+msgstr ""
+
+msgid "Optional — not if block content relies on core CSS"
+msgstr ""
+
+msgid "Removes front-end styles <code>wp-block-library</code>, <code>global-styles</code>, and <code>classic-theme-styles</code> (and stops enqueueing global styles)"
+msgstr ""
+
+msgid "Stops forcing the spelling “WordPress” (capital P) in titles, content, comments, and widget text via <code>capital_P_dangit</code>"
+msgstr ""
+
+msgid "Stops loading remote block patterns from <code>api.wordpress.org</code> in the block editor"
+msgstr ""
+
+msgid "Removes the “Thank you for creating with WordPress.” text from the wp-admin footer"
+msgstr ""
+
+msgid "Hides the language dropdown on <code>wp-login.php</code>"
+msgstr ""
+
+msgid "Optional — only if the site does not use comments"
+msgstr ""
+
+msgid "Closes comments and trackbacks on all post types, hides existing comments, removes Comments from the admin menu and admin bar, and deregisters <code>comment-reply</code>"
+msgstr ""
+
+msgid "Does not delete old comments from the database"
+msgstr ""
+
+msgid "Blocks <code>?author=1</code> style probes and author archive URLs (<code>/author/name/</code>), and removes the users provider from core sitemaps"
+msgstr ""
+
+msgid "WPForms"
+msgstr ""
+
+msgid "Load Assets Globally (WPForms setting)"
+msgstr ""
+
+msgid "WPForms CSS/JS on pages without a form shortcode/block"
+msgstr ""
+
+msgid "Admin bar menu"
+msgstr ""
+
+msgid "Announcements / notification feed"
+msgstr ""
+
+msgid "Menu: Analytics, SMTP, About, Community, Addons…"
+msgstr ""
+
+msgid "Front-end assets"
+msgstr ""
+
+msgid "Forces <code>wpforms_global_assets</code> to false so CSS/JS load only when WPForms renders a form (overrides WPForms → Settings → “Load Assets Globally”)"
+msgstr ""
+
+msgid "Optional — not if the form is only in a widget/template"
+msgstr ""
+
+msgid "Dequeues handles starting with <code>wpforms</code> on singular pages without <code>[wpforms]</code> / block <code>wpforms/form-selector</code> in post content"
+msgstr ""
+
+msgid "Hides the WPForms menu in the Admin bar (front end and wp-admin)"
+msgstr ""
+
+msgid "Removes the Dashboard widget “WPForms” (<code>wpforms_reports_widget_lite</code> / Pro) from <code>wp-admin > Dashboard</code>"
+msgstr ""
+
+msgid "Disables the WPForms announcements / notification feed (<code>wpforms_admin_notifications_has_access</code>)"
+msgstr ""
+
+msgid "Removes upsell submenu items under WPForms: Analytics, SMTP, About, Community, WPConsent, Addons"
+msgstr ""
+
+msgid "WP Mail SMTP"
+msgstr ""
+
+msgid "Flyout quick links menu"
+msgstr ""
+
+msgid "Menu: About Us, recommended plugins, Upgrade to Pro"
+msgstr ""
+
+msgid "Email delivery error admin notices"
+msgstr ""
+
+msgid "Notices"
+msgstr ""
+
+msgid "Removes the Dashboard widget “WP Mail SMTP” (<code>wp_mail_smtp_reports_widget_lite</code>) from <code>wp-admin > Dashboard</code>"
+msgstr ""
+
+msgid "Hides the WP Mail SMTP menu in the Admin bar (front end and wp-admin)"
+msgstr ""
+
+msgid "Disables the WP Mail SMTP announcements / notification feed (<code>wp_mail_smtp_admin_notifications_has_access</code>)"
+msgstr ""
+
+msgid "Hides the floating flyout quick-links menu on WP Mail SMTP admin screens"
+msgstr ""
+
+msgid "Removes About Us, recommended-plugin landing pages, and “Upgrade to Pro” from the WP Mail SMTP admin menu"
+msgstr ""
+
+msgid "Not recommended — hides real delivery failures"
+msgstr ""
+
+msgid "Disables admin notices about failed email delivery (<code>wp_mail_smtp_admin_is_error_delivery_notice_enabled</code>)"
+msgstr ""
